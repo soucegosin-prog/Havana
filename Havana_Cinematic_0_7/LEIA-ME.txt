@@ -1,0 +1,35 @@
+HAVANA — LANDING PAGE PREMIUM / PRÉVIA INTERNA
+=============================================
+Como abrir: extraia o ZIP completo; abra index.html no Chrome. Não mova o HTML isoladamente. Os arquivos de imagem e vídeo estão em assets/ e usam caminhos relativos. Não exige Python, instalação ou banco de dados.
+
+Hospedagem: projeto HTML/CSS/JS estático, sem painel ou servidor próprio. Após validação, importe a pasta em um repositório e escolha Other (sem build) na Vercel, com raiz do projeto nesta pasta. Use um plano que permita atividade comercial (Hobby não permite). Para revisão online, habilite proteção de acesso na Vercel. A diretiva noindex não é uma proteção de acesso. Não foi implantado nem comprado domínio.
+
+Materiais revisados nesta etapa: 12 imagens da pasta compactada de maio/2026; 4 arquivos da pasta Imagem Progressiva (2 artes de preço, foto fundo branco e foto recortada); três vídeos, por 8 quadros distribuídos no tempo em cada arquivo: Apresentação produto.mp4 (13,1s), Modo de usar Progressiva.mp4 (38,8s) e Criativo progressiva 13 05 26.mp4 (26,5s). Não foi feita revisão integral do áudio nem de todos os arquivos das subpastas. Não foram usados depoimentos, fotos de clientes ou listas de contatos.
+
+Mídia incorporada: foto oficial recortada convertida para WebP, sem alteração da embalagem; composição editorial por CSS. Vídeo de apresentação real reduzido a 540px de largura, sem áudio e com fade de entrada/saída; poster extraído do vídeo. O vídeo não tem depoimentos adicionados ou resultados fabricados. A autorização comercial dos materiais deve ser confirmada com o produtor.
+
+Ofertas: 1x170, 2x225, 3x320 — valores de referência. Links foram fornecidos pelo usuário e estão em config.js para referência, mas não são acionados nesta versão. O link progcreme2x125 foi excluído da seleção porque seu preço total e quantidade são incertos. Comissão do kit não foi confirmada. A economia de kits é comparada à multiplicação do preço individual de referência. Não há dados de conversão comprovados.
+
+Antes de lançamento: confirmar registro sanitário vigente como alisante, composição/advertências, permissões de uso de mídia/marca, dados do vendedor, política de privacidade/garantia, preço e logística no checkout, atribuição de afiliação, suporte ao comprador e regras de publicidade; implementar redirecionamento de checkout e integração do pixel (com consentimento quando aplicável), preservando UTMs; validar o evento de pedido separado de pagamento. A página é intencionalmente uma prévia, não uma loja publicada. Nenhum token ou dados pessoais são coletados. Não há nenhum pixel ativo nem compra real.
+
+Anvisa: https://www.gov.br/anvisa/pt-br/comunicacao/campanhas/estetica/produtos-alisantes-e-ondulantes-para-cabelo
+Vercel: https://vercel.com/docs/plans/hobby
+
+VERSÃO CINEMATIC — 0.3
+Experiência mobile com fotografia original, iluminação interativa, ampliação do rótulo, partículas decorativas, arcos de luz, movimento suave do frasco, parallax, revelação de conteúdo, barra de progresso, seleção de kits animada e controle de pausa. Sem dependências externas. O sistema respeita prefers-reduced-motion; animações contínuas param fora da tela.
+Abra index.html. Para testes em servidor: python -m http.server 8000 na pasta (opcional).
+Não publique esta prévia como oferta comercial. O checkout e pixels permanecem inativos; registro sanitário, atribuição, condições dos kits, autorização de mídia e dados comerciais obrigatórios precisam ser confirmados.
+
+VERSÃO 0.4 — FILME DE ANTES E DEPOIS
+Vídeo original: pasta Fotos e vídeos Antes e Depois, WhatsApp Video 2025-09-25 at 17.37.49.mp4 (84,7 s).
+Cortes: 20–25, 26–30, 35–40, 61–65, 75–82 segundos. Reprodução sem áudio, sem retoques do cabelo.
+31 arquivos de vídeo importados; 25 únicos por SHA-256, 24 examinados por amostragem de quadros, 1 sem decodificação de imagem. A gravação apresenta continuidade visual e o frasco, mas não comprova eficácia ou autorização de imagem. Confirmar direitos, regularização, alegações e links antes de publicar.
+
+VERSÃO 0.5 — PAGAMENTO NA ENTREGA
+Destaque na primeira tela, seção animada, ofertas, botão fixo e modal. Comunicação condicionada à cobertura e condições Logzz. Checkout real continua desativado; demais pendências da versão anterior permanecem.
+
+VERSÃO 0.6 — CONVERSÃO DIRETA
+Mantida a base 0.5. CTA imediato para oferta individual, botão fixo abre a prévia do kit selecionado, CTA após o vídeo. Os dois vídeos usam autoplay silencioso, loop e playsinline, sem controles na experiência padrão. A preferência de movimento reduzido do sistema continua respeitada, com controles de vídeo nesse modo. Restrições de reprodução automática do navegador podem exigir interação. A compra real permanece desabilitada.
+
+VERSÃO 0.7 — PRIMEIRA DOBRA E DOIS KITS
+Retirado o subtítulo Cuidado capilar. Frasco animado movido para antes do texto de compra no mobile. Apenas 1x170 e 2x225. Seleção inicial individual, kit duplo destacado e escolha no modal. Checkout real permanece desativado.
